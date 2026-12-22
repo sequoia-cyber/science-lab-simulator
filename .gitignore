@@ -1,0 +1,10 @@
+# 依赖目录（体积大，通过 npm install 生成）
+node_modules/
+
+# WorkBuddy 项目数据（非项目源码）
+.workbuddy/
+
+# 日志与临时文件
+*.log
+.DS_Store
+Thumbs.db

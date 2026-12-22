@@ -1,0 +1,15 @@
+{
+  "name": "science-lab-simulator",
+  "version": "1.0.0",
+  "description": "物理、化学、生物实验模拟器 - 自由搭建实验室沙盒",
+  "main": "main.js",
+  "scripts": {
+    "start": "node launcher.js",
+    "dev": "node launcher.js"
+  },
+  "author": "WorkBuddy",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
